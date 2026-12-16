@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #09131a; color: #edf5f7; font: 16px/1.55 system-ui, sans-serif; }
+main { width: min(94%, 1020px); margin: 4vh auto; }
+header, footer, ul { display: flex; align-items: center; gap: 18px; }
+header { justify-content: space-between; margin-bottom: 22px; }
+h1 { margin: 4px 0 0; font-size: clamp(23px, 3.3vw, 36px); letter-spacing: -.05em; }
+small { color: #54dac3; font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+header span, p { font-size: 14px; color: #a6b9c4; }
+section { position: relative; overflow: hidden; background: radial-gradient(ellipse at top, #1a303e, #0b1821); border: 1px solid #304857; border-radius: 16px; }
+canvas { display: block; width: 100%; height: clamp(360px, 56vh, 590px); cursor: grab; touch-action: none; }
+canvas:active { cursor: grabbing; }
+.metric, ul, #reset { position: absolute; font-size: 13px; }
+.metric { left: 20px; top: 18px; color: #c5d7df; pointer-events: none; }
+strong { font-size: 26px; color: white; font-variant-numeric: tabular-nums; }
+ul { left: 20px; bottom: 16px; list-style: none; padding: 0; margin: 0; pointer-events: none; }
+li::before { display: inline-block; content: ""; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: #54dac3; }
+li:nth-child(2)::before { background: #ffca60; }
+li:nth-child(3)::before { background: #85979f; }
+button { font: inherit; border: 0; border-radius: 8px; padding: 9px 15px; cursor: pointer; }
+#reset { right: 16px; top: 16px; background: #263c4a; color: #ebfaf7; }
+#play { min-width: 100px; color: #091a1a; background: #54dac3; font-weight: 650; }
+button:hover { filter: brightness(1.15); }
+footer { margin: 22px 0; }
+input { accent-color: #54dac3; flex: 1; min-width: 0; cursor: pointer; }
+output { min-width: 52px; text-align: right; font-variant-numeric: tabular-nums; }
+p { margin: 4px 0; word-break: keep-all; }
+@media (max-width: 570px) {
+  header { align-items: start; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+  .metric, #reset, ul { font-size: 12px; }
+  ul { gap: 12px; }
+}
