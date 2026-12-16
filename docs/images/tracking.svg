@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">분리 구간의 J2 최대 절대 추종 오차</title>
+  <desc id="desc">분리 정지 1건 0.465도, 연속 후퇴 5건 0.028도, 0.006도, 0.007도, 0.070도, 0.084도</desc>
+  <rect width="900" height="400" rx="14" fill="#10212c"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#edf6fa">
+    <text x="32" y="45" font-weight="700" font-size="23">청진기 분리 구간의 J2 최대 추종 오차</text>
+    <text x="865" y="44" fill="#afc3d1" text-anchor="end" font-size="16">RTDE · 125 Hz</text>
+    <path d="M164 74V349 M288 74V349 M412 74V349 M536 74V349 M660 74V349 M784 74V349" stroke="#334b59"/>
+  <g transform="translate(0,100)">
+    <text x="139" y="6" text-anchor="end">분리 정지</text>
+    <rect x="164" y="-11" width="577.18" height="22" rx="3" fill="#e99755"/>
+    <text x="753.18" y="6" font-weight="600">0.465°</text>
+  </g>
+  <g transform="translate(0,145)">
+    <text x="139" y="6" text-anchor="end">연속 후퇴 1</text>
+    <rect x="164" y="-11" width="34.67" height="22" rx="3" fill="#56d6bb"/>
+    <text x="210.67" y="6" font-weight="600">0.028°</text>
+  </g>
+  <g transform="translate(0,190)">
+    <text x="139" y="6" text-anchor="end">연속 후퇴 2</text>
+    <rect x="164" y="-11" width="8.02" height="22" rx="3" fill="#56d6bb"/>
+    <text x="184.02" y="6" font-weight="600">0.006°</text>
+  </g>
+  <g transform="translate(0,235)">
+    <text x="139" y="6" text-anchor="end">연속 후퇴 3</text>
+    <rect x="164" y="-11" width="8.53" height="22" rx="3" fill="#56d6bb"/>
+    <text x="184.53" y="6" font-weight="600">0.007°</text>
+  </g>
+  <g transform="translate(0,280)">
+    <text x="139" y="6" text-anchor="end">연속 후퇴 4</text>
+    <rect x="164" y="-11" width="87.10" height="22" rx="3" fill="#56d6bb"/>
+    <text x="263.10" y="6" font-weight="600">0.070°</text>
+  </g>
+  <g transform="translate(0,325)">
+    <text x="139" y="6" text-anchor="end">연속 후퇴 5</text>
+    <rect x="164" y="-11" width="104.30" height="22" rx="3" fill="#56d6bb"/>
+    <text x="280.30" y="6" font-weight="600">0.084°</text>
+  </g>
+    <g fill="#afc3d1" text-anchor="middle" font-size="15">
+      <text x="164" y="374">0.0°</text>
+      <text x="288" y="374">0.1°</text>
+      <text x="412" y="374">0.2°</text>
+      <text x="536" y="374">0.3°</text>
+      <text x="660" y="374">0.4°</text>
+      <text x="784" y="374">0.5°</text>
+    </g>
+  </g>
+</svg>
