@@ -23,8 +23,7 @@ def rot_angle_deg(R):
 
 
 def angle_deg(u, v):
-    u, v = np.asarray(u, float), np.asarray(v, float)
-    c = float(u @ v / (np.linalg.norm(u) * np.linalg.norm(v)))
+    c = float(unit(u) @ unit(v))
     return math.degrees(math.acos(max(-1.0, min(1.0, c))))
 
 
@@ -63,7 +62,9 @@ def solve_translation(R_tc, samples):
         rows.append(np.hstack([R_bt, -np.eye(3)]))           # R_bt t_tc - b = -(R_bt R_tc p + t_t)
         rhs.append(-(R_bt @ R_tc @ p + t_t))
     A, y = np.vstack(rows), np.concatenate(rhs)
-    x, *_ = np.linalg.lstsq(A, y, rcond=None)
+    x, _, rank, _ = np.linalg.lstsq(A, y, rcond=None)
+    if rank < 6:
+        raise ValueError("Need independent tool rotations to resolve translation")
     t_tc, b = x[:3], x[3:]
     resid = [float(np.linalg.norm(R_bt @ (R_tc @ p + t_tc) + t_t - b) * 1000)
              for R_bt, t_t, p in ((np.asarray(a, float), np.asarray(c, float), np.asarray(d, float))
